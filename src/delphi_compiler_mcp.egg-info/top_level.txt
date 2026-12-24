@@ -1,1 +1,0 @@
-delphi_mcp_server
